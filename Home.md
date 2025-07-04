@@ -1,10 +1,3 @@
-
----
-
-# ✅ Wiki Pages
-
-## ➤ **Home.md**
-
 ```markdown
 # PixelPals
 
