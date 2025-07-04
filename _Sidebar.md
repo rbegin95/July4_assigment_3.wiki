@@ -1,3 +1,4 @@
-Home
-About
-Contact
+- [Home](Home)
+- [About](About)
+- [How to Contribute](Contribute)
+- [Contact](Contact)
